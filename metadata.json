@@ -1,0 +1,7 @@
+{
+  "name": "ManuIAis Imaginários",
+  "description": "Uma IA criativa que gera manuais de instrução poéticos e absurdos para elementos do cotidiano capturados em fotos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
